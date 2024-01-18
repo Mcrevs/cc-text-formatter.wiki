@@ -75,7 +75,7 @@ The second coloured string to be joined.
 
 The two coloured strings joined together.
 
-## split(str, width[, backtrack])
+## `split(str, width[, backtrack])`
 Split a coloured string into a list of coloured strings based off of control characters such as `\n` and a maximum line width. This function attempts to keep words on one line.
 
 * `str`: coloured string
@@ -94,7 +94,7 @@ The maximum space that can be left at the end of a line. Use 0 to always break w
 
 A list of coloured strings with each coloured string representing one line of text.
 
-## `local function align(str, width[, alignment][, padding][, fill])`
+## `align(str, width[, alignment][, padding][, fill])`
 Align a coloured string horizontally.
 
 * `str`: coloured string
@@ -121,7 +121,7 @@ Weather or not to fill to the right of the string with the character to fill up 
 
 The aligned coloured string.
 
-## alignLines(lines, width, alignment, padding, fill)
+## `alignLines(lines, width, alignment, padding, fill)`
 Align a list of coloured strings horizontally. It just runs `align` on each line.
 
 * `str`: list of coloured strings
@@ -148,7 +148,7 @@ Weather or not to fill to the right of the string with the character to fill up 
 
 The aligned list of coloured strings.
 
-## print(str[, monitor])
+## `print(str[, monitor])`
 Print a string to the screen. It uses the coloured text format, always starts on a new line and scrolls the monitor if necessary. It is the equivalent of the `print` function but for coloured text.
 
 * `str`: `string`
