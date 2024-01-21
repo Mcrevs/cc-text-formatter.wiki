@@ -75,7 +75,7 @@ The second coloured string to be joined.
 
 The two coloured strings joined together.
 
-## `split(str, width[, backtrack])`
+## `split(str, width[, backtrack][, max_lines])`
 Split a coloured string into a list of coloured strings based off of control characters such as `\n` and a maximum line width. This function attempts to keep words on one line.
 
 * `str`: coloured string
@@ -90,9 +90,13 @@ The maximum width that a line can be.
 
 The maximum space that can be left at the end of a line. Use 0 to always break words. Defaults to a value based off of the width.
 
-* returns: list of coloured strings
+* `max_lines`: `number` or `nil`
 
-A list of coloured strings with each coloured string representing one line of text.
+The number of lines to split the text across, remaining text is returned as the second return value. This is useful for variable width text fields. Default -1.
+
+* returns: list of coloured strings, coloured string
+
+A list of coloured strings with each coloured string representing one line of text. A coloured string containing the part of the string that was not able to be split onto the specified number of lines.
 
 ## `align(str, width[, alignment][, padding][, fill])`
 Align a coloured string horizontally.
@@ -149,7 +153,7 @@ Weather or not to fill to the right of the string with the character to fill up 
 The aligned list of coloured strings.
 
 ## `print(str[, monitor])`
-Print a string to the screen. It uses the coloured text format, always starts on a new line and scrolls the monitor if necessary. It is the equivalent of the `print` function but for coloured text.
+Print a string to the screen. It uses the coloured text format, always completes the current line from the cursor position and scrolls the monitor if necessary. It is the equivalent of the `print` function but for coloured text.
 
 * `str`: `string`
 
